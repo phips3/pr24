@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Медіа на веб-сторінці</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    h1 {
+        text-align: center;
+        color: #1f3a93;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        color: #2e7d32;
+        margin-top: 25px;
+    }
+
+    h3 {
+        color: #6a1b9a;
+    }
+
+    p {
+        max-width: 900px;
+    }
+
+    audio, video, iframe, img {
+        display: block;
+        margin: 15px auto;
+        border-radius: 10px;
+    }
+
+    hr {
+        margin: 30px 0;
+        border: none;
+        height: 1px;
+        background: #ddd;
+    }
+
+    a {
+        color: #1565c0;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+</head>
+<body>
+
+<h1>Додавання звуку та відео</h1>
+
+<h2>Аудіоплеєр</h2>
+
+<audio controls loop>
+    <source src="audio/melody.mp3" type="audio/mpeg">
+    <source src="audio/melody.ogg" type="audio/ogg">
+    Ваш браузер не підтримує аудіо.
+</audio>
+
+<p>
+Файл melody.mp3 використовується для демонстрації роботи HTML5-тега audio.
+Формат MP3 є найпоширенішим аудіоформатом і підтримується всіма сучасними браузерами.
+Також додано резервне джерело у форматі OGG.
+</p>
+
+<hr>
+
+<h2>Відеоплеєр</h2>
+
+<video controls width="640" height="360" poster="images/poster.jpg" preload="metadata">
+    <source src="video/clip.mp4" type="video/mp4">
+    <source src="video/clip.webm" type="video/webm">
+    Ваш браузер не підтримує відео.
+</video>
+
+<p>
+Це приклад відео з заставкою. Для початку відтворення натисніть кнопку Play.
+</p>
+
+<hr>
+
+<h2>Відео з автоматичним відтворенням</h2>
+
+<video autoplay muted loop width="320" poster="images/poster.jpg">
+    <source src="video/clip.mp4" type="video/mp4">
+    <source src="video/clip.webm" type="video/webm">
+    Ваш браузер не підтримує відео.
+</video>
+
+<p>
+Цей приклад демонструє використання атрибутів autoplay, muted та loop.
+</p>
+
+<hr>
+
+<h2>Відео із зовнішнього сервісу (YouTube)</h2>
+
+<iframe
+width="560"
+height="315"
+src="https://www.youtube.com/embed/eZsUCq-MN7k?si=Asg91eavtK4RvsMv"
+title="YouTube video player"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+
+<p>
+<a href="https://www.youtube.com/watch?v=eZsUCq-MN7k" target="_blank">
+Переглянути на YouTube
+</a>
+</p>
+
+<hr>
+
+<h3>Мій улюблений виконавець – Макс Корж</h3>
+
+<img src="images/maxkorzh.jpg" alt="Макс Корж" width="300">
+
+<p>
+Макс Корж — відомий білоруський співак, автор пісень та музикант.
+Його творчість поєднує елементи репу, поп-музики та року.
+Пісні Макса Коржа користуються великою популярністю серед молоді завдяки
+щирим текстам і впізнаваному стилю виконання.
+</p>
+
+<p>
+Після початку повномасштабної війни в Україні виконавець публічно
+висловився проти війни та підтримав людей, які постраждали від бойових дій.
+Однією з найвідоміших антивоєнних композицій стала пісня «Свой дом».
+Його позицію часто порівнюють із позицією гурту «Ляпіс Трубєцкой»,
+який також відкрито підтримує Україну та нещодавно давав свій
+концерт у Києві.
+</p>
+
+<audio controls>
+    <source src="audio/maxkorzh.mp3" type="audio/mpeg">
+    Ваш браузер не підтримує аудіо.
+</audio>
+
+<p>
+Фрагмент композиції Макса Коржа «Небо поможет нам».
+</p>
+
+<iframe
+width="560"
+height="315"
+src="https://www.youtube.com/embed/7wnAfBje1BM?si=Nrw4ZOr5MumRf2nz"
+title="Макс Корж - Свій дім"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+
+<p>
+<a href="https://www.youtube.com/watch?v=7wnAfBje1BM" target="_blank">
+Переглянути кліп на YouTube
+</a>
+</p>
+
+<hr>
+
+<h2>Контрольні запитання</h2>
+
+<ol>
+    <li>
+        Найкраще підтримуються формати MP3 для аудіо та MP4 для відео.
+    </li>
+
+    <li>
+        Атрибут controls додає елементи керування медіафайлом:
+        відтворення, пауза, регулювання гучності та перемотування.
+    </li>
+
+    <li>
+        Для додавання заставки використовується атрибут poster у тегу video.
+        Наприклад: poster="images/poster.jpg".
+    </li>
+
+    <li>
+        Автовідтворення часто блокується браузерами через політику захисту користувачів.
+        Для роботи autoplay зазвичай використовується атрибут muted.
+    </li>
+
+    <li>
+        Для безперервного повторення відео використовується атрибут loop.
+    </li>
+
+    <li>
+        Атрибут preload="metadata" дозволяє завантажувати лише службову інформацію
+        про відео (тривалість, розміри тощо) без повного завантаження файлу.
+    </li>
+
+    <li>
+        Для вставки відео з YouTube використовується тег iframe.
+    </li>
+</ol>
+
+</body>
+</html>
